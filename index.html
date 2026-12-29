@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ansh Gujar — Creative Portfolio | UI/UX, Web &amp; AI/ML</title>
+  <meta name="description" content="Creative portfolio of Ansh Gujar — Integrated M.Tech Artificial Intelligence student at VIT Bhopal, UI/UX Designer, and Full-Stack Developer." />
+  <meta name="theme-color" content="#060606" />
+
+  <!-- Fonts matching the editorial poster design -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css?v=10" />
+</head>
+<body>
+  <!-- Subtle ambient background layers (crimson streaks + grain) -->
+  <div class="bg-atmosphere" aria-hidden="true">
+    <div class="glow glow-hero"></div>
+    <div class="glow glow-mid"></div>
+    <div class="glow glow-bottom"></div>
+    <div class="laser laser-1"></div>
+    <div class="laser laser-2"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- Top scroll progress hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle sticky quick-nav that appears on scroll -->
+  <nav class="floating-nav" id="floatingNav" aria-label="Section navigation">
+    <a href="#top" class="fnav-brand">ANSH<span>.</span></a>
+    <div class="fnav-links">
+      <a href="#services">What I Do</a>
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button type="button" class="fnav-cta" data-open-contact>Let&rsquo;s Talk</button>
+  </nav>
+
+  <!-- Main Poster Container -->
+  <main class="page-shell" id="top">
+
+    <!-- ═══════════════════════════════════════════
+         TOP META BAR
+         ═══════════════════════════════════════════ -->
+    <header class="top-bar">
+      <div class="top-bar-left">
+        <span class="meta-label">CREATIVE PORTFOLIO</span>
+        <span class="meta-line" aria-hidden="true"></span>
+      </div>
+      <nav class="top-bar-nav" aria-label="Primary quick links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="top-bar-right availability-btn" data-open-contact title="Start a project or send a message">
+        <span class="meta-label">AVAILABLE FOR FREELANCE</span>
+        <span class="status-dot" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <!-- ═══════════════════════════════════════════
+         HERO SECTION (proportional editorial canvas)
+         ═══════════════════════════════════════════ -->
+    <section class="hero" aria-label="Introduction">
+      <!-- Giant edge-to-edge PORTFOLIO wordmark -->
+      <div class="hero-wordmark-wrap">
+        <h1 class="sr-only">Ansh Gujar — Portfolio</h1>
+        <svg class="hero-wordmark-svg" viewBox="0 0 1000 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <text
+            x="500"
+            y="206"
+            text-anchor="middle"
+            textLength="994"
+            lengthAdjust="spacingAndGlyphs"
+            fill="#f4e1be"
+            font-family="'Anton', Impact, 'Arial Narrow', sans-serif"
+            font-size="252"
+          >PORTFOLIO</text>
+        </svg>
+      </div>
+
+      <!-- Rotating circular badge overlapping bottom-right of O -->
+      <div class="stamp-badge" aria-hidden="true">
+        <svg class="stamp-ring" viewBox="0 0 120 120">
+          <defs>
+            <path id="stampCirclePath" d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+          </defs>
+          <text fill="#f4e1be" font-family="Barlow Condensed, sans-serif" font-size="9.2" font-weight="700" letter-spacing="2.6">
+            <textPath href="#stampCirclePath" startOffset="0%">
+              UI/UX • AI &amp; ML • WEB DESIGN • CODE •
+            </textPath>
+          </text>
+        </svg>
+        <svg class="stamp-star" viewBox="0 0 40 40" fill="#e51d2a">
+          <path d="M20 0C21.2 12.5 27.5 18.8 40 20C27.5 21.2 21.2 27.5 20 40C18.8 27.5 12.5 21.2 0 20C12.5 18.8 18.8 12.5 20 0Z" />
+        </svg>
+      </div>
+
+      <!-- Dramatic crimson orb behind portrait -->
+      <div class="hero-red-orb" aria-hidden="true"></div>
+
+      <!-- Cutout portrait overlapping lower half of PORTFOLIO -->
+      <div class="hero-center">
+        <img
+          src="assets/ansh-portrait.png?v=3"
+          alt="Portrait of Ansh Gujar wearing sunglasses and a black blazer over a turtleneck"
+          class="hero-portrait"
+          width="1026"
+          height="1252"
+        />
+      </div>
+
+      <!-- Left column: disciplines + red dash + quote + signature -->
+      <div class="hero-left reveal">
+        <h2 class="hero-disciplines">UI / UX / WEB</h2>
+        <ul class="hero-sublist">
+          <li>USER EXPERIENCE</li>
+          <li>USER INTERFACE</li>
+          <li>WEB DESIGN</li>
+        </ul>
+        <span class="hero-accent-line" aria-hidden="true"></span>
+
+        <div class="hero-quote">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p>LEARNING TODAY,<br />BUILDING TOMORROW.</p>
+        </div>
+
+        <div class="signature hero-signature" aria-label="Ansh Gujar signature">Ansh Gujar</div>
+      </div>
+
+      <!-- Right column: ANSH GUJAR + role + bio + 3 stat cards -->
+      <div class="hero-right reveal">
+        <div class="hero-name-block">
+          <h2 class="hero-name">ANSH<br />GUJAR</h2>
+          <p class="hero-role">AI/ML STUDENT <span class="role-dash" aria-hidden="true">&mdash;</span></p>
+        </div>
+
+        <p class="hero-bio">
+          I&rsquo;m an Integrated M.Tech Artificial Intelligence student at VIT Bhopal, passionate about AI, technology and building innovative solutions.
+        </p>
+
+        <div class="hero-stats" role="list">
+          <div class="stat-card" role="listitem">
+            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="3" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+              <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01" stroke-width="2.4" />
+            </svg>
+            <strong class="stat-value">6</strong>
+            <span class="stat-label">Months<br />Experience</span>
+          </div>
+
+          <div class="stat-card" role="listitem">
+            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 2 7 12 12 22 7 12 2" />
+              <polyline points="2 12 12 17 22 12" />
+              <polyline points="2 17 12 22 22 17" />
+            </svg>
+            <strong class="stat-value">5+</strong>
+            <span class="stat-label">Projects</span>
+          </div>
+
+          <div class="stat-card" role="listitem">
+            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              <line x1="12" y1="7" x2="12" y2="13" />
+              <line x1="9" y1="10" x2="15" y2="10" />
+            </svg>
+            <strong class="stat-value">Good</strong>
+            <span class="stat-label">LinkedIn<br />Feedback</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         MAIN FRAMED EDITORIAL BENTO GRID
+         ═══════════════════════════════════════════ -->
+    <div class="poster-frame">
+
+      <!-- ROW 1: WHAT I DO -->
+      <section class="frame-band services-band" id="services" aria-labelledby="services-heading">
+        <div class="services-header reveal">
+          <h2 id="services-heading" class="section-heading">WHAT I DO</h2>
+          <span class="heading-bar" aria-hidden="true"></span>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18.37 2.63 14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3Z" />
+                <path d="M9 8c-2 3-4 3.5-7 4l8 10c2-1 6-5 6-7" />
+              </svg>
+            </div>
+            <h3>UI/UX DESIGN</h3>
+            <p>Designing modern and engaging user experiences that drive results.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h3>WEB DESIGN</h3>
+            <p>Building modern, responsive and high-performance websites.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="6" width="12" height="12" rx="2" />
+                <rect x="9.5" y="9.5" width="5" height="5" rx="0.5" />
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+              </svg>
+            </div>
+            <h3>AI &amp; ML</h3>
+            <p>Exploring the future with intelligent solutions and machine learning.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="8 7 3 12 8 17" />
+                <polyline points="16 7 21 12 16 17" />
+                <line x1="14" y1="5" x2="10" y2="19" />
+              </svg>
+            </div>
+            <h3>C++, Python &amp; Learning Rust</h3>
+            <p>Writing efficient code and exploring new technologies.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ROW 2: MY PROCESS + FEATURED WORK -->
+      <div class="frame-band split-work-band">
+        <!-- Left: MY PROCESS -->
+        <section class="process-col" id="process" aria-labelledby="process-heading">
+          <div class="section-header-row reveal">
+            <h2 id="process-heading" class="section-heading">MY PROCESS</h2>
+          </div>
+
+          <ol class="process-list">
+            <li class="process-item reveal is-active" tabindex="0">
+              <span class="process-num">01</span>
+              <span class="process-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18h6M10 22h4" />
+                  <path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z" />
+                </svg>
+              </span>
+              <div class="process-copy">
+                <h3>DISCOVER</h3>
+                <p>Understand goals, audience and project requirements.</p>
+              </div>
+            </li>
+
+            <li class="process-item reveal" tabindex="0">
+              <span class="process-num">02</span>
+              <span class="process-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+              </span>
+              <div class="process-copy">
+                <h3>RESEARCH</h3>
+                <p>Analyze, explore and find the best approach.</p>
+              </div>
+            </li>
+
+            <li class="process-item reveal" tabindex="0">
+              <span class="process-num">03</span>
+              <span class="process-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                  <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                  <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                  <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                  <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+                </svg>
+              </span>
+              <div class="process-copy">
+                <h3>DESIGN</h3>
+                <p>Create clean, modern and user-centric designs.</p>
+              </div>
+            </li>
+
+            <li class="process-item reveal" tabindex="0">
+              <span class="process-num">04</span>
+              <span class="process-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="8 7 3 12 8 17" />
+                  <polyline points="16 7 21 12 16 17" />
+                  <line x1="14" y1="5" x2="10" y2="19" />
+                </svg>
+              </span>
+              <div class="process-copy">
+                <h3>DEVELOP</h3>
+                <p>Build and implement the solution.</p>
+              </div>
+            </li>
+
+            <li class="process-item reveal" tabindex="0">
+              <span class="process-num">05</span>
+              <span class="process-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+              </span>
+              <div class="process-copy">
+                <h3>TEST</h3>
+                <p>Ensure quality and performance.</p>
+              </div>
+            </li>
+
+            <li class="process-item reveal" tabindex="0">
+              <span class="process-num">06</span>
+              <span class="process-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                  <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                </svg>
+              </span>
+              <div class="process-copy">
+                <h3>DELIVER</h3>
+                <p>Launch and share the final product.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Right: FEATURED WORK -->
+        <section class="work-col" id="work" aria-labelledby="work-heading">
+          <div class="section-header-row work-header-row reveal">
+            <h2 id="work-heading" class="section-heading">FEATURED WORK</h2>
+            <button type="button" class="view-more-link" id="openAllProjects">
+              View more projects <span aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Card 1: Figma Prototypes -->
+            <article class="project-card reveal" data-project-id="figma-prototypes" tabindex="0" role="button" aria-label="Open Figma Prototypes project details">
+              <div class="project-thumb">
+                <img src="assets/project-figma.jpg" alt="Dark mode mobile UI/UX Figma prototypes showcase" loading="lazy" />
+              </div>
+              <div class="project-meta">
+                <span class="project-badge badge-figma" aria-hidden="true">
+                  <svg viewBox="0 0 38 57" fill="none">
+                    <path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5Z" fill="#1ABCFE"/>
+                    <path d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0Z" fill="#0ACF83"/>
+                    <path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19Z" fill="#FF7262"/>
+                    <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5Z" fill="#F24E1E"/>
+                    <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5Z" fill="#A259FF"/>
+                  </svg>
+                </span>
+                <div class="project-text">
+                  <h3>Figma Prototypes</h3>
+                  <span>UI/UX DESIGN</span>
+                </div>
+                <span class="project-arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </article>
+
+            <!-- Card 2: Hospital Management System -->
+            <article class="project-card reveal" data-project-id="hospital-system" tabindex="0" role="button" aria-label="Open Hospital Management System project details">
+              <div class="project-thumb">
+                <img src="assets/project-hospital.jpg" alt="Hospital Management System dark medical dashboard with ECG waveform" loading="lazy" />
+              </div>
+              <div class="project-meta">
+                <span class="project-badge badge-cyan" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M9.5 3h5v6.5H21v5h-6.5V21h-5v-6.5H3v-5h6.5V3z" />
+                  </svg>
+                </span>
+                <div class="project-text">
+                  <h3>Hospital Management System</h3>
+                  <span>FULL STACK / PYTHON</span>
+                </div>
+                <span class="project-arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </article>
+
+            <!-- Card 3: Student Management System -->
+            <article class="project-card reveal" data-project-id="student-system" tabindex="0" role="button" aria-label="Open Student Management System project details">
+              <div class="project-thumb">
+                <img src="assets/project-student.jpg" alt="Student Management System dashboard UI with graduation cap" loading="lazy" />
+              </div>
+              <div class="project-meta">
+                <span class="project-badge badge-blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </span>
+                <div class="project-text">
+                  <h3>Student Management System</h3>
+                  <span>FULL STACK / PYTHON</span>
+                </div>
+                <span class="project-arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </article>
+
+            <!-- Card 4: Web Development -->
+            <article class="project-card reveal" data-project-id="web-development" tabindex="0" role="button" aria-label="Open Web Development project details">
+              <div class="project-thumb">
+                <img src="assets/project-webdev.jpg" alt="Web Development dark code editor and glowing code symbol" loading="lazy" />
+              </div>
+              <div class="project-meta">
+                <span class="project-badge badge-cyan" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="8 7 3 12 8 17" />
+                    <polyline points="16 7 21 12 16 17" />
+                    <line x1="14" y1="5" x2="10" y2="19" />
+                  </svg>
+                </span>
+                <div class="project-text">
+                  <h3>Web Development</h3>
+                  <span>HTML / CSS / JS</span>
+                </div>
+                <span class="project-arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <!-- ROW 3: ABOUT ME + TOOLS I USE -->
+      <div class="frame-band split-about-band">
+        <!-- Left: ABOUT ME -->
+        <section class="about-col" id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading" class="section-heading reveal">ABOUT ME</h2>
+
+          <div class="about-content reveal">
+            <div class="about-photo-card">
+              <img src="assets/ansh-portrait.png?v=3" alt="Ansh Gujar" width="1026" height="1252" loading="lazy" />
+            </div>
+
+            <div class="about-copy">
+              <p>
+                I&rsquo;m Ansh Gujar, an Integrated M.Tech Artificial Intelligence student at VIT Bhopal. I love exploring new technologies, building creative projects and solving real-world problems with AI and design.
+              </p>
+              <ul class="about-bullets">
+                <li>AI/ML Enthusiast</li>
+                <li>UI/UX Designer</li>
+                <li>Problem Solver</li>
+                <li>Web Developer</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right: TOOLS I USE -->
+        <section class="tools-col" aria-labelledby="tools-heading">
+          <!-- Subtle rotating wireframe globe accent -->
+          <div class="wireframe-globe" aria-hidden="true">
+            <svg viewBox="0 0 200 200" fill="none" stroke="#e51d2a" stroke-width="0.9">
+              <circle cx="100" cy="100" r="90" />
+              <ellipse cx="100" cy="100" rx="68" ry="90" />
+              <ellipse cx="100" cy="100" rx="40" ry="90" />
+              <line x1="100" y1="10" x2="100" y2="190" />
+              <line x1="10" y1="100" x2="190" y2="100" />
+              <ellipse cx="100" cy="100" rx="90" ry="62" />
+              <ellipse cx="100" cy="100" rx="90" ry="32" />
+              <path d="M24 55 Q100 76 176 55" />
+              <path d="M24 145 Q100 124 176 145" />
+            </svg>
+          </div>
+
+          <h2 id="tools-heading" class="section-heading reveal">TOOLS I USE</h2>
+
+          <div class="tools-row reveal">
+            <!-- Python -->
+            <div class="tool-tile" title="Python">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <path fill="#3776AB" d="M23.8 4C14.1 4 14.7 8.2 14.7 8.2v4.4h9.3v1.3H11.1S4.8 13.2 4.8 23.1s5.5 9.6 5.5 9.6h3.3v-4.6s-.2-5.5 5.4-5.5h9.2s5.2.1 5.2-5V9.2S34.2 4 23.8 4zm-5.1 3c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8-1.8-.8-1.8-1.8.8-1.8 1.8-1.8z"/>
+                <path fill="#FFD43B" d="M24.2 44c9.7 0 9.1-4.2 9.1-4.2v-4.4H24v-1.3h12.9s6.3.7 6.3-9.2-5.5-9.6-5.5-9.6h-3.3v4.6s.2 5.5-5.4 5.5h-9.2s-5.2-.1-5.2 5v8.4S13.8 44 24.2 44zm5.1-3c-1 0-1.8-.8-1.8-1.8s.8-1.8 1.8-1.8 1.8.8 1.8 1.8-.8 1.8-1.8 1.8z"/>
+              </svg>
+              <span>Python</span>
+            </div>
+
+            <!-- Figma -->
+            <div class="tool-tile" title="Figma">
+              <svg viewBox="0 0 38 57" aria-hidden="true">
+                <path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5Z" fill="#1ABCFE"/>
+                <path d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0Z" fill="#0ACF83"/>
+                <path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19Z" fill="#FF7262"/>
+                <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5Z" fill="#F24E1E"/>
+                <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5Z" fill="#A259FF"/>
+              </svg>
+              <span>Figma</span>
+            </div>
+
+            <!-- C++ -->
+            <div class="tool-tile" title="C++">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <polygon fill="#00599C" points="24,3 42,13.5 42,34.5 24,45 6,34.5 6,13.5"/>
+                <path fill="#004482" d="M24 24L42 13.5v21L24 45z"/>
+                <path fill="#659AD2" d="M24 3l18 10.5L24 24 6 13.5z" opacity="0.35"/>
+                <path fill="#fff" d="M24 14c-5.5 0-10 4.5-10 10s4.5 10 10 10c3.6 0 6.8-1.9 8.6-4.8l-4.2-2.4c-.9 1.4-2.5 2.4-4.4 2.4-2.9 0-5.2-2.3-5.2-5.2s2.3-5.2 5.2-5.2c1.9 0 3.5 1 4.4 2.4l4.2-2.4C30.8 15.9 27.6 14 24 14z"/>
+                <path fill="#fff" d="M31.5 22.8h1.5v-1.5h1.5v1.5H36v1.5h-1.5v1.5H33v-1.5h-1.5zm5.2 0h1.5v-1.5h1.5v1.5h1.5v1.5h-1.5v1.5h-1.5v-1.5h-1.5z"/>
+              </svg>
+              <span>C++</span>
+            </div>
+
+            <!-- VS Code -->
+            <div class="tool-tile" title="VS Code">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <path fill="#0065A9" d="M34.6 4.2L17.4 20.1 8.1 13 4.5 15v18l3.6 2 9.3-7.1 17.2 15.9 8.9-4.3V8.5l-8.9-4.3z"/>
+                <path fill="#007ACC" d="M34.6 4.2v39.6l8.9-4.3V8.5l-8.9-4.3z"/>
+                <path fill="#1F9CF0" d="M34.6 4.2L11.2 26.1l-3.1-2.4L34.6 4.2zm0 39.6L11.2 21.9l-3.1 2.4 26.5 19.5z" opacity="0.25"/>
+                <path fill="#fff" d="M34.6 13.7L21.5 24l13.1 10.3V13.7z" opacity="0.16"/>
+              </svg>
+              <span>VS Code</span>
+            </div>
+
+            <!-- Rust -->
+            <div class="tool-tile" title="Rust">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="17" fill="none" stroke="#60a5fa" stroke-width="3.2" stroke-dasharray="5.2 2.4" />
+                <circle cx="24" cy="24" r="13.5" fill="none" stroke="#93c5fd" stroke-width="1.6" />
+                <text x="24" y="30" text-anchor="middle" fill="#60a5fa" font-family="Anton, sans-serif" font-size="18" font-weight="700">R</text>
+              </svg>
+              <span>Rust</span>
+            </div>
+          </div>
+
+          <blockquote class="tools-quote reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <div>
+              <p>Always learning, always building, because technology never stops.</p>
+              <footer>&mdash; Ansh Gujar</footer>
+            </div>
+          </blockquote>
+        </section>
+      </div>
+    </div><!-- /.poster-frame -->
+
+    <!-- ═══════════════════════════════════════════
+         FOOTER / LET'S COLLABORATE
+         ═══════════════════════════════════════════ -->
+    <footer class="collab-footer" id="contact" aria-labelledby="collab-heading">
+      <!-- Left: Contact info -->
+      <div class="collab-left reveal">
+        <h2 id="collab-heading" class="section-heading">LET&rsquo;S COLLABORATE</h2>
+        <p class="collab-sub">Have a project in mind or just want to say hi? I&rsquo;d love to hear from you.</p>
+
+        <ul class="contact-list">
+          <li>
+            <button type="button" class="contact-link copy-email-btn" id="copyEmailBtn" data-email="anshgujar363@gmail.com" title="Click to copy email address">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </span>
+              <span>anshgujar363@gmail.com</span>
+              <span class="copy-hint" aria-hidden="true">Copy</span>
+            </button>
+          </li>
+
+          <li>
+            <div class="contact-link static-link">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </span>
+              <span>Greater Bhopal, Madhya Pradesh</span>
+            </div>
+          </li>
+
+          <li>
+            <a href="https://www.youtube.com/@The_AnshVerse7" target="_blank" rel="noopener noreferrer" class="contact-link" id="youtubeLink">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
+                </svg>
+              </span>
+              <span>@The_AnshVerse7</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Center: SCAN TO CONNECT QR Cards -->
+      <div class="collab-center reveal">
+        <h3 class="section-heading qr-heading">SCAN TO CONNECT</h3>
+        <div class="qr-pair">
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Ansh%20Gujar%20VIT%20Bhopal" target="_blank" rel="noopener noreferrer" class="qr-item" id="linkedinLink" aria-label="Connect on LinkedIn">
+            <div class="qr-box">
+              <div class="qr-canvas" id="qrLinkedin" aria-hidden="true"></div>
+              <span class="qr-logo qr-logo-linkedin" aria-hidden="true">in</span>
+            </div>
+            <span class="qr-label">LINKEDIN</span>
+          </a>
+
+          <a href="https://github.com/search?q=Ansh+Gujar&type=users" target="_blank" rel="noopener noreferrer" class="qr-item" id="githubLink" aria-label="Connect on GitHub">
+            <div class="qr-box">
+              <div class="qr-canvas" id="qrGithub" aria-hidden="true"></div>
+              <span class="qr-logo qr-logo-github" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z" />
+                </svg>
+              </span>
+            </div>
+            <span class="qr-label">GITHUB</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Red star crest + tagline + signature -->
+      <div class="collab-right reveal">
+        <div class="star-crest" aria-hidden="true">
+          <span class="crest-line"></span>
+          <svg class="crest-star" viewBox="0 0 60 60" fill="#e51d2a">
+            <path d="M30 0C31.8 19.5 40.5 28.2 60 30C40.5 31.8 31.8 40.5 30 60C28.2 40.5 19.5 31.8 0 30C19.5 28.2 28.2 19.5 30 0Z" />
+          </svg>
+        </div>
+        <div class="collab-tagline-wrap">
+          <p class="collab-tagline">DESIGNING<br />INTELLIGENT<br />EXPERIENCES.</p>
+          <div class="signature footer-signature" aria-label="Ansh Gujar signature">Ansh Gujar</div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="copyright-bar">
+      <span>&copy; <span id="currentYear">2026</span> Ansh Gujar. Built with passion in Bhopal.</span>
+      <button type="button" class="back-to-top" id="backToTop">Back to top &uarr;</button>
+    </div>
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       PROJECT DETAIL MODAL
+       ═══════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      <div class="modal-image-wrap">
+        <img id="modalProjectImage" src="" alt="" />
+        <span class="modal-category-pill" id="modalProjectCategory"></span>
+      </div>
+      <div class="modal-body">
+        <h3 id="modalProjectTitle" class="modal-title"></h3>
+        <p id="modalProjectDesc" class="modal-desc"></p>
+
+        <div class="modal-section">
+          <h4>Key Highlights</h4>
+          <ul id="modalProjectHighlights" class="modal-highlights"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Tech Stack</h4>
+          <div id="modalProjectTags" class="modal-tags"></div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-primary" data-open-contact>Discuss Similar Project &rarr;</button>
+          <button type="button" class="btn-secondary" data-close-modal>Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       ALL PROJECTS DRAWER / MODAL
+       ═══════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="allProjectsModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="allProjectsTitle">
+    <div class="modal-panel modal-panel-wide">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      <div class="modal-header-simple">
+        <h3 id="allProjectsTitle" class="section-heading">ALL PROJECTS</h3>
+        <p>Filter by discipline and explore featured work &amp; experiments.</p>
+        <div class="filter-pills" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+          <button type="button" class="filter-pill" data-filter="uiux">UI/UX Design</button>
+          <button type="button" class="filter-pill" data-filter="fullstack">Full Stack / Python</button>
+          <button type="button" class="filter-pill" data-filter="web">Web Dev</button>
+          <button type="button" class="filter-pill" data-filter="aiml">AI / ML</button>
+        </div>
+      </div>
+      <div class="all-projects-grid" id="allProjectsGrid"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT / COLLABORATE MODAL
+       ═══════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-panel modal-panel-narrow">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      <div class="modal-header-simple">
+        <span class="modal-eyebrow"><span class="status-dot"></span> AVAILABLE FOR FREELANCE</span>
+        <h3 id="contactModalTitle" class="section-heading">START A PROJECT</h3>
+        <p>Drop a quick note below — or email <a href="mailto:anshgujar363@gmail.com" class="inline-accent">anshgujar363@gmail.com</a> directly.</p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <label>
+          <span>Your Name</span>
+          <input type="text" name="name" placeholder="Alex Rivera" required />
+        </label>
+        <label>
+          <span>Email Address</span>
+          <input type="email" name="email" placeholder="alex@example.com" required />
+        </label>
+        <label>
+          <span>Project Type</span>
+          <select name="type">
+            <option value="UI/UX Design">UI/UX Design</option>
+            <option value="Web Design & Development">Web Design &amp; Development</option>
+            <option value="AI / ML Solution">AI / ML Solution</option>
+            <option value="Full Stack Python Project">Full Stack / Python Project</option>
+            <option value="Just Saying Hi">Just Saying Hi</option>
+          </select>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Tell me about your idea, timeline, or goals..." required></textarea>
+        </label>
+        <button type="submit" class="btn-primary btn-full">Send Message &rarr;</button>
+        <p class="form-note" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Lightweight QR code library (with offline fallback built into script.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" defer></script>
+  <script src="script.js?v=10" defer></script>
+</body>
+</html>
