@@ -91,8 +91,7 @@ const PROJECTS = [
     categoryLabel: 'UI/UX DESIGN • VYBE',
     filter: 'uiux',
     featured: false,
-    image: null,
-    artLabel: 'FIGMA\nDESIGNS',
+    image: 'assets/project-figma-designs.jpg',
     link: 'https://www.figma.com/design/J7P5rqePPo8p3bbMdq8ye2/VYBE?node-id=99-2&t=7UlnVenOMF0pS4Ye-1',
     linkLabel: 'View Project',
     description:
