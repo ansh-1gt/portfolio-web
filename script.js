@@ -20,6 +20,8 @@ const PROJECTS = [
     filter: 'uiux',
     featured: true,
     image: 'assets/project-figma.jpg',
+    link: 'https://www.figma.com/proto/tSaaomZbUpbJbnzCTCbhj6/Insta-design-page?t=K6awFAstpRAkQAUw-1',
+    linkLabel: 'View Project',
     description:
       'A curated collection of dark-mode mobile and web app UI/UX prototypes crafted in Figma — focused on crisp visual hierarchy, tactile micro-interactions, accessible contrast, and smooth design systems.',
     highlights: [
@@ -36,6 +38,8 @@ const PROJECTS = [
     filter: 'fullstack',
     featured: true,
     image: 'assets/project-hospital.jpg',
+    link: 'https://github.com/ansh-1gt/Hospital-Management-System-',
+    linkLabel: 'View Project',
     description:
       'A structured Python-powered hospital operations platform designed to streamline patient admissions, doctor schedules, appointment queues, and medical records through an intuitive dark-first interface.',
     highlights: [
@@ -52,6 +56,8 @@ const PROJECTS = [
     filter: 'fullstack',
     featured: true,
     image: 'assets/project-student.jpg',
+    link: 'https://github.com/ansh-1gt/Student-Performance-Management-System',
+    linkLabel: 'View Project',
     description:
       'An academic management dashboard built to track student enrollment, attendance percentages, course completion metrics, and semester performance reports in one responsive workspace.',
     highlights: [
@@ -68,6 +74,8 @@ const PROJECTS = [
     filter: 'web',
     featured: true,
     image: 'assets/project-webdev.jpg',
+    link: 'https://ansh-portfolio-liart-iota.vercel.app/',
+    linkLabel: 'View Project',
     description:
       'Modern responsive websites, interactive landing pages, and clean frontend components engineered with semantic HTML, modern CSS layouts, and lightweight vanilla JavaScript.',
     highlights: [
@@ -319,6 +327,18 @@ function openProjectModal(projectId) {
 
   const tagsWrap = $('#modalProjectTags');
   tagsWrap.innerHTML = project.tags.map((t) => `<span class="tag-chip">${t}</span>`).join('');
+
+  const linkBtn = $('#modalProjectLink');
+  if (linkBtn) {
+    if (project.link) {
+      linkBtn.href = project.link;
+      linkBtn.innerHTML = `${project.linkLabel || 'View Project'} &nearr;`;
+      linkBtn.hidden = false;
+    } else {
+      linkBtn.hidden = true;
+      linkBtn.removeAttribute('href');
+    }
+  }
 
   openModal(modal);
 }

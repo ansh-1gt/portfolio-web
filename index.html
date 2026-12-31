@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <!-- Subtle ambient background layers (crimson streaks + grain) -->
@@ -672,7 +672,8 @@
         </div>
 
         <div class="modal-actions">
-          <button type="button" class="btn-primary" data-open-contact>Discuss Similar Project &rarr;</button>
+          <a id="modalProjectLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" hidden>View Project &nearr;</a>
+          <button type="button" class="btn-secondary" data-open-contact>Discuss Similar Project &rarr;</button>
           <button type="button" class="btn-secondary" data-close-modal>Close</button>
         </div>
       </div>
@@ -745,6 +746,6 @@
 
   <!-- Lightweight QR code library (with offline fallback built into script.js) -->
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" defer></script>
-  <script src="script.js?v=10" defer></script>
+  <script src="script.js?v=11" defer></script>
 </body>
 </html>
